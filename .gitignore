@@ -1,0 +1,6 @@
+.venv/
+data/
+*.pth
+*.npz
+.DS_Store
+.ipynb_checkpoints/
