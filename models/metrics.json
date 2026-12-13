@@ -1,0 +1,10 @@
+{
+  "best_epoch": 20,
+  "val_loss": 0.1409,
+  "accuracy": 1.0,
+  "sensitivity_recall": 1.0,
+  "precision": 1.0,
+  "auc_roc": 1.0,
+  "train_samples": 15,
+  "val_samples": 5
+}
